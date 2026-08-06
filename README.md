@@ -4,9 +4,9 @@ Welcome to my personal collection of dotfiles. As a macOS user, I've curated var
 
 This repository houses my configurations for:
 
-Vim: Tailored settings for my preferred editor, optimizing my coding experience.  
-Zsh: Customizations for the Z shell that enhance my terminal usability.  
-Tmux: Configuration for managing multiple terminal sessions effortlessly.  
+Vim: Managed with vim-plug, using coc.nvim for completion/diagnostics and format-on-save via Prettier, NERDCommenter, fzf, vim-fugitive, and an airline statusline with the Catppuccin Mocha theme.  
+Zsh: oh-my-zsh with the Powerlevel10k theme, fzf/zsh-syntax-highlighting/zsh-autosuggestions/z plugins, pnpm, nvm, and a 1Password CLI plugin integration.  
+Tmux: Managed with TPM, including tmux-sensible, vim-tmux-navigator, and Catppuccin Mocha theming, plus clipboard/mouse passthrough tuned for working inside Claude Code.  
 Coc: Conquer of Completion settings for a rich coding experience in Vim.  
 Setup Script: A convenient script to automate the setup of these tools on a new machine.
 
