@@ -114,8 +114,11 @@ export PNPM_HOME="/Users/mike/Library/pnpm"
 export PATH="$PNPM_HOME:$PATH"
 # pnpm end
 
-export NVM_DIR="$HOME/.nvm"
-  [ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
-  [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
-
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+
+# Created by `pipx` on 2025-02-06 11:49:17
+export PATH="$PATH:/Users/mike/.local/bin"
+
+source ~/.config/op/plugins.sh
+
+alias claude-9arm='claude --settings ~/.claude-9arm.json --model=qwen3.6-35b-a3b'
