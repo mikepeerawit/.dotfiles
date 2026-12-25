@@ -18,6 +18,7 @@ Feel free to use and adapt these configurations to fit your own development need
 | File | Purpose |
 | --- | --- |
 | `.zshrc` | Zsh / oh-my-zsh configuration |
+| `.p10k.zsh` | Powerlevel10k prompt |
 | `.vimrc` | Vim configuration (vim-plug, coc.nvim, airline) |
 | `.tmux.conf` | Tmux configuration (TPM, Catppuccin) |
 | `coc-settings.json` | coc.nvim settings |
@@ -52,4 +53,4 @@ After the script finishes:
 
 1. Open vim and run `:PlugInstall` to fetch the vim plugins.
 2. Open tmux and press `prefix + I` to fetch the other tmux plugins via TPM. The script pins `catppuccin/tmux` to commit `6e40906`, because newer versions look different.
-3. Restart your shell (or `source ~/.zshrc`) to pick up the Powerlevel10k prompt; run `p10k configure` if `~/.p10k.zsh` doesn't already exist. If you add a `.p10k.zsh` to this repo, the script links it too.
+3. Restart your shell (or `source ~/.zshrc`) to pick up the Powerlevel10k prompt. To change the prompt, run `p10k configure` or edit `.p10k.zsh`.

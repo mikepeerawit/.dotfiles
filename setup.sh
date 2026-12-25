@@ -110,4 +110,4 @@ if [ -d "$BACKUP" ]; then echo "Your old files are in $BACKUP"; fi
 echo "Don't forget to:"
 echo "  1. Open vim and run :PlugInstall"
 echo "  2. Open tmux and press prefix + I to fetch the other tmux plugins"
-echo "  3. Restart your shell (or 'source ~/.zshrc') and run 'p10k configure' if ~/.p10k.zsh doesn't exist"
+echo "  3. Restart your shell (or 'source ~/.zshrc')"
