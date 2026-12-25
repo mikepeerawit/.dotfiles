@@ -122,4 +122,3 @@ export PATH="$HOME/.local/bin:$PATH"
 # 1Password shell plugins: only on Macs where they are set up
 [ -f ~/.config/op/plugins.sh ] && source ~/.config/op/plugins.sh
 
-alias claude-9arm='claude --settings ~/.claude-9arm.json --model=qwen3.6-35b-a3b'
