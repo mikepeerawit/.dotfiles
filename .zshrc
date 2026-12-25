@@ -110,15 +110,16 @@ source $ZSH/oh-my-zsh.sh
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 # pnpm
-export PNPM_HOME="/Users/mike/Library/pnpm"
+export PNPM_HOME="$HOME/Library/pnpm"
 export PATH="$PNPM_HOME:$PATH"
 # pnpm end
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
-# Created by `pipx` on 2025-02-06 11:49:17
-export PATH="$PATH:/Users/mike/.local/bin"
+# pipx, Antigravity CLI and other tools installed for this user
+export PATH="$HOME/.local/bin:$PATH"
 
-source ~/.config/op/plugins.sh
+# 1Password shell plugins: only on Macs where they are set up
+[ -f ~/.config/op/plugins.sh ] && source ~/.config/op/plugins.sh
 
 alias claude-9arm='claude --settings ~/.claude-9arm.json --model=qwen3.6-35b-a3b'

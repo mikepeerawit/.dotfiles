@@ -31,7 +31,7 @@ Feel free to use and adapt these configurations to fit your own development need
 - [Homebrew](https://brew.sh)
 - A [Nerd Font](https://www.nerdfonts.com), for the Powerlevel10k prompt and airline icons to render correctly
 - [nvm](https://github.com/nvm-sh/nvm) and [pnpm](https://pnpm.io) for Node
-- [1Password CLI](https://developer.1password.com/docs/cli) (`~/.config/op/plugins.sh` is sourced in `.zshrc`)
+- [1Password CLI](https://developer.1password.com/docs/cli) (`.zshrc` loads `~/.config/op/plugins.sh` if it exists)
 
 ## Usage
 
